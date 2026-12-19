@@ -1,0 +1,25 @@
+:root {
+    --bg: #171717;
+    --surface: #252525;
+    --surface-hover: #383838;
+    --beige: #e4e4c1;
+    --red-accent: #8F1717;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:TF2Build ;
+}
+
+html {
+    background-color: var(--bg);
+}
+
+@font-face {
+    font-family: 'TF2Build';
+    src: url('@/assets/font/TF2Build.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
